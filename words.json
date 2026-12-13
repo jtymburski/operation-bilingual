@@ -1288,6 +1288,100 @@
           "chinese": "女"
         }
       ]
+    },
+    {
+      "name": "Furniture",
+      "items": [
+        {
+          "english": "furniture",
+          "yale": "gāsī",
+          "jyutping": "gaa1si1",
+          "chinese": "傢俬"
+        },
+        {
+          "english": "a sofa",
+          "yale": "yāt jēung sōfá",
+          "jyutping": "jat1 zoeng1 so1faa2",
+          "chinese": "一張梳化"
+        },
+        {
+          "english": "a dining table",
+          "yale": "yāt jēung chāantói",
+          "jyutping": "jat1 zoeng1 caan1toi2",
+          "chinese": "一張餐枱"
+        },
+        {
+          "english": "a dining chair",
+          "yale": "yāt jēung chāanyí",
+          "jyutping": "jat1 zoeng1 caan1ji2",
+          "chinese": "一張餐椅"
+        },
+        {
+          "english": "a coffee table",
+          "yale": "yāt jēung chàhgēi",
+          "jyutping": "jat1 zoeng1 caa4gei1",
+          "chinese": "一張茶几"
+        },
+        {
+          "english": "an easy chair",
+          "yale": "yāt jēung ōnlohkyí",
+          "jyutping": "jat1 zoeng1 on1lok6ji2",
+          "chinese": "一張安樂椅"
+        },
+        {
+          "english": "a bookcase",
+          "yale": "yāt go syūgá",
+          "jyutping": "jat1 go3 syu1gaa2",
+          "chinese": "一個書架"
+        }
+      ]
+    },
+    {
+      "name": "Money",
+      "items": [
+        {
+          "english": "$1",
+          "yale": "yāt mān",
+          "jyutping": "jat1 man1",
+          "chinese": "一蚊"
+        },
+        {
+          "english": "$10",
+          "yale": "sahp mān",
+          "jyutping": "sap6 man1",
+          "chinese": "十蚊"
+        },
+        {
+          "english": "$100",
+          "yale": "yāt-baak mān",
+          "jyutping": "jat1 baak3 man1",
+          "chinese": "一百蚊"
+        },
+        {
+          "english": "$1,000",
+          "yale": "yāt-chīn mān",
+          "jyutping": "jat1 cin1 man1",
+          "chinese": "一千蚊"
+        },
+        {
+          "english": "$10,000",
+          "yale": "yāt-maahn mān",
+          "jyutping": "jat1 maan6 man1",
+          "chinese": "一萬蚊"
+        },
+        {
+          "english": "$100,000",
+          "yale": "sahp-maahn mān",
+          "jyutping": "sap6 maan6 man1",
+          "chinese": "十萬蚊"
+        },
+        {
+          "english": "$1,000,000",
+          "yale": "yāt-baakmaahn mān",
+          "jyutping": "jat1 baak3maan6 man1",
+          "chinese": "一百萬蚊"
+        }
+      ]
     }
   ]
 }
